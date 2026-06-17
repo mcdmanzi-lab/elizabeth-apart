@@ -1,0 +1,6 @@
+{
+  "name": "Elizabeth Golf Apartment",
+  "description": "A premium, high-converting single-page website for the luxury Elizabeth Golf Apartment in Nyarutarama, Kigali, Rwanda, overlooking the Kigali Golf Course.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
